@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+.tools/
+
+# Astro output and generated files
+dist/
+.astro/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Logs and operating-system files
+*.log
+.DS_Store
+
+# Deployment tooling
+.netlify/
+.vercel/

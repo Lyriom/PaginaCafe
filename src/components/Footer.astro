@@ -1,0 +1,25 @@
+---
+import { site } from "../config";
+---
+
+<footer class="site-footer">
+  <div class="container footer-main">
+    <a class="brand brand-footer" href="#inicio" aria-label={`${site.name}, volver arriba`}>
+      <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
+        <path d="M8 30.5 19.5 12l6.2 9.2 3.2-4.7L38 30.5"></path>
+        <path d="M11.5 31.2c5.2-4.1 15.7-4.1 21 0"></path>
+        <path d="M19.4 34.2c2-1.4 4.9-1.4 7 0"></path>
+      </svg>
+      <span class="brand-copy"><strong>{site.name}</strong><small>{site.descriptor}</small></span>
+    </a>
+    <p>Una forma más cercana de descubrir café premium de Loja.</p>
+    <div class="footer-contact">
+      <span>Pedidos y consultas</span>
+      <a href={`tel:${site.phoneE164}`}>{site.phoneDisplay}</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span data-year></span> {site.name}. {site.location}.</p>
+    <a href="#inicio">Volver arriba ↑</a>
+  </div>
+</footer>

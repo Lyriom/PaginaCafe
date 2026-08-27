@@ -1,0 +1,64 @@
+---
+import { messages, site, whatsappUrl } from "../config";
+
+const orderLink = whatsappUrl(messages.info);
+---
+
+<header class="site-header" data-header>
+  <div class="header-shell">
+    <a class="brand" href="#inicio" aria-label={`${site.name}, ir al inicio`}>
+      <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
+        <path d="M8 30.5 19.5 12l6.2 9.2 3.2-4.7L38 30.5"></path>
+        <path d="M11.5 31.2c5.2-4.1 15.7-4.1 21 0"></path>
+        <path d="M19.4 34.2c2-1.4 4.9-1.4 7 0"></path>
+      </svg>
+      <span class="brand-copy">
+        <strong>{site.name}</strong>
+        <small>{site.descriptor}</small>
+      </span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Navegación principal">
+      <a href="#cafe">El café</a>
+      <a href="#origen">Origen</a>
+      <a href="#ritual">Tu pedido</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+
+    <a
+      class="button button-small button-accent header-cta js-whatsapp"
+      href={orderLink}
+      target="_blank"
+      rel="noopener noreferrer"
+      data-whatsapp-location="header"
+    >
+      Pedir ahora
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m6.5 13.5 7-7m-5.6 0h5.6v5.6"></path></svg>
+    </a>
+
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-label="Abrir menú"
+      aria-controls="mobile-menu"
+      aria-expanded="false"
+      data-menu-toggle
+    >
+      <span></span><span></span>
+    </button>
+  </div>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Navegación móvil" data-mobile-menu hidden>
+    <a href="#cafe">El café</a>
+    <a href="#origen">Origen</a>
+    <a href="#ritual">Tu pedido</a>
+    <a href="#preguntas">Preguntas</a>
+    <a
+      class="button button-accent js-whatsapp"
+      href={orderLink}
+      target="_blank"
+      rel="noopener noreferrer"
+      data-whatsapp-location="mobile-menu"
+    >Pedir por WhatsApp</a>
+  </nav>
+</header>

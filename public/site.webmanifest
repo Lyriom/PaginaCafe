@@ -1,0 +1,9 @@
+{
+  "name": "Bruma Sur",
+  "short_name": "Bruma Sur",
+  "description": "Selección de café premium de Loja, Ecuador.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f4eddf",
+  "theme_color": "#10251d"
+}
